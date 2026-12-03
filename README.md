@@ -13,7 +13,7 @@ To create the solid model from given drawing and section the solid model
 ## PROCEDURE:
 1.	Open new file and then select sketch icon.
 2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
 ![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
 
